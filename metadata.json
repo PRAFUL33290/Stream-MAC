@@ -1,0 +1,6 @@
+{
+  "name": "Ventura Stream",
+  "description": "Assistant vocal et visuel style macOS Ventura propulsé par Gemini Live pour observer votre écran, décrire vos actions et vous débloquer en temps réel.",
+  "requestFramePermissions": ["microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
